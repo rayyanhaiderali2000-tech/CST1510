@@ -39,14 +39,3 @@ records = [
 for record in records:
     difference, percent, status = check_record(record["value"], record["limit"])
     print_report(record["label"], difference, percent, status)
-
-
-
-
-# ==========================================================================
-# 4. Before you finish:
-#
-#    [ ] Run it and check every record's numbers are correct by hand
-#    [ ] If you are loading from a file, check what happens when the file
-#        does not exist - write the error down
-#    [ ] Check every function still does one job
